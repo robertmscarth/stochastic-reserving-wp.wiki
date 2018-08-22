@@ -8,3 +8,5 @@ Other repositories of interest:
 
 * [[https://github.com/jbogaardt/chainladder-python]]
 * [[https://github.com/mages/ChainLadder]]
+
+Click [here](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/Bibliography) for a page containing links to all the papers in the bibliography.
