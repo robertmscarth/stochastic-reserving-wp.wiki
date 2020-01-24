@@ -2,9 +2,9 @@ Below is a list of the references in the working party's second paper "A Practit
 
 **Alai, D. H., Merz, M. and Wüthrich, M. V. 2011.** Mean-square error of prediction in the Bornhuetter-Ferguson claims reserving method: revisited. Annals of Actuarial Science. 2011. Vol. 5(1), pp. 7-17.
 
-**Alai, D. H., Merz, M. and Wüthrich, M. V. 2009.** [Mean-squared error of prediction in the Bornhuetter-Ferguson claims reserving method] (https://pdfs.semanticscholar.org/e7f9/450d6cd1e2b1087b29bd3ef5c5cb462d7338.pdf). Annals of Actuarial Science. 2009. Vol. 4(1), pp. 7-31.
+**Alai, D. H., Merz, M. and Wüthrich, M. V. 2009.** Mean-squared error of prediction in the Bornhuetter-Ferguson claims reserving method. Annals of Actuarial Science. 2009. Vol. 4(1), pp. 7-31.
 
-**Appert-Raullin, Y., et al. 2013.** One-Year Volatility of Reserve Risk in a Multivariate Framework. HAL archives-ouvertes.fr. 2013.
+**Appert-Raullin, Y., et al. 2013.** [One-Year Volatility of Reserve Risk in a Multivariate Framework](https://hal.archives-ouvertes.fr/file/index/docid/848492/filename/APPERT-RAULLIN_DEVINEAU_PICHEVIN_TANN_-_One-Year_Volatility_of_Reserve_Risk_in_a_Multivariate_Framework_v1.pdf). HAL archives-ouvertes.fr. 2013.
 
 **Björkwall, S., Hössjer, O. and Ohlsson, E. 2009.** Non-parametric and parametric bootstrap techniques for arbitrary age-to-age development factor methods in stochastic claims reserving. Scandinavian Actuarial Journal. 2009. Vol. 4, pp. 306-331.
 
