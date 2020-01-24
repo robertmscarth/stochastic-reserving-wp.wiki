@@ -32,13 +32,13 @@ Below is a list of the references in the working party's second paper "A Practit
 
 **Dal Moro, E. and Lo, J. 2014.** An industry question: the ultimate and one-year reserving. Uncertainty for different non-life reserving methodologies. ASTIN Bulletin. 2014. Vol. 44(3), pp. 495-499.
 
-**De Felice, M. and F., Moriconi. 2003.** Risk Based Capital in P&C Loss Reserving or Stressing the Triangle. Research Group on “Insurance Companies and Pension Funds”: Working paper no.1. 2003.
+**De Felice, M. and F., Moriconi. 2003.** [Risk Based Capital in P&C Loss Reserving or Stressing the Triangle](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.149.9518&rep=rep1&type=pdf). Research Group on “Insurance Companies and Pension Funds”: Working paper no.1. 2003.
 
-**Diers, D. 2009.** Stochastic re-reserving in multi-year internal models – an approach based on simulations. ASTIN Colloquium. 2009.
+**Diers, D. 2009.** [Stochastic re-reserving in multi-year internal models – an approach based on simulations](https://www.actuaries.org/ASTIN/Colloquia/Helsinki/Papers/S4_11_Diers.pdf). ASTIN Colloquium. 2009.
 
-**EIOPA. 2011.** Calibration of the Premium and Reserve Risk Factors in the Standard Formula of Solvency II. Report of the Joint Working Group on Non-Life and Health NSLT Calibration. 2011.
+**EIOPA. 2011.** [Calibration of the Premium and Reserve Risk Factors in the Standard Formula of Solvency II](https://eiopa.europa.eu/Publications/Reports/EIOPA-11-163-A-Report_JWG_on_NL_and_Health_non-SLT_Calibration.pdf). Report of the Joint Working Group on Non-Life and Health NSLT Calibration. 2011.
 
-**England, P., Cairns, M. and Scarth, R. 2012.** The one-year view of reserving risk: The “actuary-in-the-box” vs emergence patterns. GIRO. 2012.
+**England, P., Cairns, M. and Scarth, R. 2012.** [The one-year view of reserving risk: The “actuary-in-the-box” vs emergence patterns](https://www.actuaries.org.uk/sites/default/files/documents/pdf/b3-1-year-view-reserving-risk-actuary-box-vs-emergence-patterns.pdf). GIRO. 2012.
 
 **European Commission. 2014.** Text of the delegated Act on Solvency II. 2014.
 
@@ -46,49 +46,49 @@ Below is a list of the references in the working party's second paper "A Practit
 
 **Hachemeister, C. A. and Stanard, J. N. 1975.** IBNR Claims Count Estimation with Static Lag Functions. XIIth ASTIN Colloquium. 1975.
 
-**Hayne, R. M. 1985.** An Estimate of Statistical Variation in Development Factor Methods. Proceedings of CAS. 1985. Vol. LXXII, pp. 25-43.
+**Hayne, R. M. 1985.** [An Estimate of Statistical Variation in Development Factor Methods](http://www.casact.org/pubs/proceed/proceed85/85025.pdf). Proceedings of CAS. 1985. Vol. LXXII, pp. 25-43.
 
 **Hindley, D. 2018.** Claims Reserving in General Insurance. Cambridge University Press. 2018.
 
-**Houltram, A. 2005.** An Empirical Approach to Insurance Liability Prediction Error Assessment. XVth General Insurance Seminar of the Institute of Actuaries of Australia. 2005.
+**Houltram, A. 2005.** [An Empirical Approach to Insurance Liability Prediction Error Assessment](https://actuaries.asn.au/Library/gipresentation_houltram4a.pdf). XVth General Insurance Seminar of the Institute of Actuaries of Australia. 2005.
 
-**International Actuarial Association. 2004.** A Global Framework for Insurer Solvency Assessment. Research Report of The Insurer Solvency Assessment Working Party. 2004.
+**International Actuarial Association. 2004.** [A Global Framework for Insurer Solvency Assessment](http://www.actuaries.org/LIBRARY/Papers/Global_Framework_Insurer_Solvency_Assessment-public.pdf). Research Report of The Insurer Solvency Assessment Working Party. 2004.
 
-**Liu, H. and R., Verrall. 2008.** Bootstrap Estimation of the Predictive Distributions of Reserves Using Paid and Incurred Claims. ASTIN Colloquium. 2008.
+**Liu, H. and R., Verrall. 2008.** [Bootstrap Estimation of the Predictive Distributions of Reserves Using Paid and Incurred Claims](http://www.actuaries.org/ASTIN/Colloquia/Manchester/Papers/liu_paper_final.pdf). ASTIN Colloquium. 2008.
 
-**Mack, T. 1993.** Distribution-Free Calculation of the Standard Error of Chain Ladder Reserve Estimates. ASTIN Bulletin. 1993. Vol. 23(2), pp. 213-225.
+**Mack, T. 1993.** [Distribution-Free Calculation of the Standard Error of Chain Ladder Reserve Estimates](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E8D207F9A4DCE30300A76780FE510437/S0515036100011764a.pdf/distributionfree_calculation_of_the_standard_error_of_chain_ladder_reserve_estimates.pdf). ASTIN Bulletin. 1993. Vol. 23(2), pp. 213-225.
 
 **Martinez-Miranda, M. D., Nielsen, J. P. and Verrall, R. 2012.** Double Chain Ladder. ASTIN Bulletin. 2012. Vol. 42(1), pp. 59-76.
 
-**Merz, M. and Wüthrich, M. 2008.** Modelling the Claims Development Result for Solvency Purposes. CAS E-Forum. 2008. Fall, pp. 542-568.
+**Merz, M. and Wüthrich, M. 2008.** [Modelling the Claims Development Result for Solvency Purposes](https://www.casact.org/pubs/forum/08fforum/21Merz_Wuetrich.pdf). CAS E-Forum. 2008. Fall, pp. 542-568.
 
-**Merz, M. and Wüthrich, M. V. 2015.** Claims run-off uncertainty: the full picture (3 July 2015). Swiss Finance Institute Research Papers No. 14-69. 2015.
+**Merz, M. and Wüthrich, M. V. 2015.** [Claims run-off uncertainty: the full picture (3 July 2015)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2524352). Swiss Finance Institute Research Papers No. 14-69. 2015.
 
-**Möhr, C. and Ogut, M. 2013.** One-year insurance risk for non-life business. SAV Assembly. 2013.
+**Möhr, C. and Ogut, M. 2013.** [One-year insurance risk for non-life business](https://www.actuaries.ch/de/downloads/aid!b9f3124e-8a75-4721-b157-1fc861a86858/id!39/one-year%20risk%20in%20non-life%20insurance%20-%20M.%20Ogut%20und%20Chr.%20Moehr.pdf). SAV Assembly. 2013.
 
-**Murphy, K. and McLennan, A. 2006.** A Method for Projecting Individual Large Claims. CAS Forum. 2006. Fall, pp. 205-236.
+**Murphy, K. and McLennan, A. 2006.** [A Method for Projecting Individual Large Claims](https://www.casact.org/pubs/forum/06fforum/209.pdf). CAS Forum. 2006. Fall, pp. 205-236.
 
-**Ohlsson, E. and Lauzeningks, J. 2009.** The one-year non-life insurance risk. Insurance: Mathematics and Economics. 2009. Vol. 45, pp. 203-208.
+**Ohlsson, E. and Lauzeningks, J. 2009.** [The one-year non-life insurance risk](http://www.observatorioifrs.cl/archivos/05%20-%20Bibliograf%EDa/15%20-%20CS/BCS-004.pdf). Insurance: Mathematics and Economics. 2009. Vol. 45, pp. 203-208.
 
-**Papachristou, D. 2016.** The emergence of risk over one year. GIRO. 2016.
+**Papachristou, D. 2016.** [The emergence of risk over one year](https://www.actuaries.org.uk/system/files/field/document/A9_The%20emergence%20of%20risk%20over%20one%20year_0.pdf). GIRO. 2016.
 
-**Quarg, G. and Mack, T. 2008.** Munich Chain Ladder. Variance. 2008. Vol. 2(2), pp. 266-299.
+**Quarg, G. and Mack, T. 2008.** [Munich Chain Ladder](http://www.variancejournal.org/issues/02-02/266.pdf). Variance. 2008. Vol. 2(2), pp. 266-299.
 
 **Renshaw, A. E. and Verrall, R. J. 1998.** A stochastic model underlying the chain ladder technique. British Actuarial Journal. 1998. Vol. 4, pp. 902-923.
 
-**Ricotta, A. and G., Clemente. 2016.** An Extension of Collective Risk Model for Stochastic Claim Reserving. Journal of Applied Finance and Banking. 2016. Vol. 6(5), pp. 45-62.
+**Ricotta, A. and G., Clemente. 2016.** [An Extension of Collective Risk Model for Stochastic Claim Reserving](http://www.scienpress.com/Upload/JAFB%2fVol%206_5_3.pdf). Journal of Applied Finance and Banking. 2016. Vol. 6(5), pp. 45-62.
 
-**Robbin, I. 2012.** A Practical Way to Estimate One-year Reserve Risk. CAS E-Forum. 2012. Summer.
+**Robbin, I. 2012.** [A Practical Way to Estimate One-year Reserve Risk](https://www.casact.org/pubs/forum/12sumforum/Robbin.pdf). CAS E-Forum. 2012. Summer.
 
-**Scarth, R. 2015.** A stochastic Bornhuetter-Ferguson model. GIRO. 2015.
+**Scarth, R. 2015.** [A stochastic Bornhuetter-Ferguson model](https://www.actuaries.org.uk/system/files/field/document/A02%20A%20Stochastic%20Bornhuetter-Ferguson%20Model.pdf). GIRO. 2015.
 
 **Taylor, G. C. and Ashe F., R. 1983.** Second moments of estimates of outstanding claims. Journal of Econometrics. 1983. Vol. 23, pp. 37-61.
 
 **Verrall, R. J. 2004.** A Bayesian Generalized Linear Model for the Bornhuetter-Ferguson Method of Claims Reserving. North American Actuarial Journal. 2004. Vol. 8(3), pp. 67-89.
 
-**Wacek, M. G. 2007.** The Path to the Ultimate Loss Ratio Estimate. CAS Forum. 2007. Winter.
+**Wacek, M. G. 2007.** [The Path to the Ultimate Loss Ratio Estimate](https://www.casact.org/pubs/forum/07wforum/07w345.pdf). CAS Forum. 2007. Winter.
 
-**White, S. and Margetts, S. 2010.** A link between the one-year and ultimate perspective on insurance risk. GIRO. 2010.
+**White, S. and Margetts, S. 2010.** [A link between the one-year and ultimate perspective on insurance risk](https://www.actuaries.org.uk/system/files/documents/pdf/workshop-d03-stuart-white-simon-margetts.pdf). GIRO. 2010.
 
 **Wüthrich, M. V. and Merz, M. 2008.** Stochastic Claims Reserving Methods in Insurance. Chichester : Wiley & Sons, 2008.
 
