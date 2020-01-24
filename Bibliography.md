@@ -6,7 +6,7 @@ Below is a list of the references in the working party's second paper "A Practit
 
 **Appert-Raullin, Y., et al. 2013.** [One-Year Volatility of Reserve Risk in a Multivariate Framework](https://hal.archives-ouvertes.fr/file/index/docid/848492/filename/APPERT-RAULLIN_DEVINEAU_PICHEVIN_TANN_-_One-Year_Volatility_of_Reserve_Risk_in_a_Multivariate_Framework_v1.pdf). HAL archives-ouvertes.fr. 2013.
 
-**Björkwall, S., Hössjer, O. and Ohlsson, E. 2009.** Non-parametric and parametric bootstrap techniques for arbitrary age-to-age development factor methods in stochastic claims reserving. Scandinavian Actuarial Journal. 2009. Vol. 4, pp. 306-331.
+**Björkwall, S., Hössjer, O. and Ohlsson, E. 2009.** [Non-parametric and parametric bootstrap techniques for arbitrary age-to-age development factor methods in stochastic claims reserving](https://www.tandfonline.com/doi/full/10.1080/03461230903239738). Scandinavian Actuarial Journal. 2009. Vol. 4, pp. 306-331.
 
 **Braun, C. 2004.** The Prediction Error of the Chain-Ladder Method applied to Correlated Run-off. ASTIN Bulletin. 2004. Vol. 34(2), pp. 399-423.
 
