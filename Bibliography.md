@@ -8,27 +8,27 @@ Below is a list of the references in the working party's second paper "A Practit
 
 **Björkwall, S., Hössjer, O. and Ohlsson, E. 2009.** [Non-parametric and parametric bootstrap techniques for arbitrary age-to-age development factor methods in stochastic claims reserving](https://www.tandfonline.com/doi/full/10.1080/03461230903239738). Scandinavian Actuarial Journal. 2009. Vol. 4, pp. 306-331.
 
-**Braun, C. 2004.** The Prediction Error of the Chain-Ladder Method applied to Correlated Run-off. ASTIN Bulletin. 2004. Vol. 34(2), pp. 399-423.
+**Braun, C. 2004.** [The Prediction Error of the Chain-Ladder Method applied to Correlated Run-off](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7C103512B3B1F7D18F599C86DD2AA58C/S0515036100013751a.pdf/prediction_error_of_the_chain_ladder_method_applied_to_correlated_runoff_triangles.pdf). ASTIN Bulletin. 2004. Vol. 34(2), pp. 399-423.
 
-**Bruce, Neil, et al. 2008.** ROC Working Party: Reserving Uncertainty. GIRO. 2008.
+**Bruce, Neil, et al. 2008.** [ROC Working Party: Reserving Uncertainty](https://www.actuaries.org.uk/system/files/documents/pdf/bruceneil.pdf). GIRO. 2008.
 
 **Bühlmann, H., et al. 2009.** Recursive Credibility Formula for Chain Ladder Factors and the Claims Development Result. ASTIN Bulletin. 2009. Vol. 39(1), pp. 275-306.
 
-**Bulmer, R. 2012.** Undertaking Specific Parameters: Latest Developments. GIRO. 2012.
+**Bulmer, R. 2012.** [Undertaking Specific Parameters: Latest Developments](https://www.actuaries.org.uk/documents/e05-undertaking-specific-parameters-usps-latest-developments). GIRO. 2012.
 
-**Carrato, A., McGuire, G. and Scarth, R. 2016.** A Practitioner’s Introduction to Stochastic Reserving. The Institute and Faculty of Actuaries. 2016.
+**Carrato, A., McGuire, G. and Scarth, R. 2016.** [A Practitioner’s Introduction to Stochastic Reserving](https://www.actuaries.org.uk/documents/practitioners-introduction-stochastic-reserving). The Institute and Faculty of Actuaries. 2016.
 
-**CEIOPS. 2010a.** CEIOPS’ Advice for Level 2 Implementing Measures on Solvency II: Undertaking Specific Parameters. 2010a.
+**CEIOPS. 2010a.** [CEIOPS’ Advice for Level 2 Implementing Measures on Solvency II: Undertaking Specific Parameters](https://eiopa.europa.eu/CEIOPS-Archive/Documents/Advices/CEIOPS-L2-Advice-Undertaking-specific-parameters.pdf). 2010a.
 
-—. 2010b. Quantitative Impact Study 5 – QIS5 - Technical Specifications. 2010b.
+**CEIOPS. 2010b.** [Quantitative Impact Study 5 – QIS5 - Technical Specifications](https://eiopa.europa.eu/Publications/QIS/QIS5-technical_specifications_20100706.pdf). 2010b.
 
-**Cerchiara, R.R. and Demarco, V. 2016.** Undertaking Specific Parameters under Solvency II: reduction of capital requirement or not? European Actuarial Journal. 2016. Vol. 6(2), pp. 351-376.
+**Cerchiara, R.R. and Demarco, V. 2016.** [Undertaking Specific Parameters under Solvency II: reduction of capital requirement or not?](https://link.springer.com/article/10.1007%2Fs13385-016-0139-6) European Actuarial Journal. 2016. Vol. 6(2), pp. 351-376.
 
-**Czernuszewicz, A. and England, P. 2009.** The Ultimate and One-Year Views of Reserving Risk with Respect to Solvency and Risk Margins. GIRO. 2009.
+**Czernuszewicz, A. and England, P. 2009.** [The Ultimate and One-Year Views of Reserving Risk with Respect to Solvency and Risk Margins](http://www.actuaries.org.uk/sites/default/files/documents/pdf/c06england.pdf). GIRO. 2009.
 
 **Dahms, R. 2007.** A loss reserving method for incomplete data. Bulletin of the Swiss Association of Actuaries. 2007. pp. 127-148.
 
-**Dahms, R., Merz, M. and Wüthrich, M. V. 2009.** Claims development result for combined claims incurred and claims paid data. Bulletin Francais d'Actuariat. 2009. Vol. 9/18, pp. 5-39.
+**Dahms, R., Merz, M. and Wüthrich, M. V. 2009.** [Claims development result for combined claims incurred and claims paid data](https://pdfs.semanticscholar.org/829c/7b34609290d0ad86847fa652e205971f8061.pdf). Bulletin Francais d'Actuariat. 2009. Vol. 9/18, pp. 5-39.
 
 **Dal Moro, E. and Lo, J. 2014.** An industry question: the ultimate and one-year reserving. Uncertainty for different non-life reserving methodologies. ASTIN Bulletin. 2014. Vol. 44(3), pp. 495-499.
 
