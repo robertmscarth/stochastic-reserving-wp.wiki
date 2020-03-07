@@ -1,7 +1,7 @@
 ### Contents
  * [Overview of repo contents](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/Guide-to-the-repo)
  * [Biblography for paper 2](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/Bibliography)
- * How to re-create the numerical examples
+ * [How to re-create the numerical examples](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/How-to-recreate-the-numerical-examples)
 
 ### Useful External Links
 Here are some links that might be useful
