@@ -1,6 +1,6 @@
 This page gives an overview of the contents of the repo.
 
-### Top Level Folders
+## Top Level Folders
 The top level folder are:
 * Boostrapping<br>
   This contains code an excel spreadsheets that implement various stochastic reserving models.
@@ -10,5 +10,3 @@ The top level folder are:
   This contains .pdf copies of the working party's papers.
 * Presentations<br>
   This contains .pdf copies of presentations given by working party members.
-* ReservingMethods<br>
-  This contains excel spreadsheets implementing various deterministic reserving methods.
