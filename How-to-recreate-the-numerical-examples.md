@@ -30,6 +30,9 @@ The following two files contain the pre-simulated random numbers for simulating 
 The following file contains the pre-simulated random numbers for simulating the prior ultimate claims:
  * AMWBF Simulated Uniforms For Pseudo Ultimate
 
+The following file can be used to create tables and graphs summarising the simulated output:
+ * Summariser
+
 ### How to run the excel workbooks
 We give a step-by-step guide to producing the Mack results for Example 1. The method is similar for the other models and methods, we describe any differences at the end.
 
@@ -47,5 +50,10 @@ We give a step-by-step guide to producing the Mack results for Example 1. The me
 3. Open the file "AMWBF Simulated Uniforms For Pseudo Ultimate.csv".
 4. Copy the data from "AMWBF Simulated Uniforms For Pseudo Ultimate.csv" to the sheet "Uniforms" of "Bootstrapping AMW-BF (Var).xlsb"
 
+### Summarising the output
+1. Open the file "Summarised.xlsb"
+2. Copy the simulated output from the sheet "Simulated Results" of the bootstrap workbook to the sheet "Simulated Results" of the workbook "Summarised.xlsb". Copy row 13 down and paste into row 20 down.
+3. On the sheet "Simulated Results" of the workbook "Summarised.xlsb" copy the formulas in EQ20:GB20 down for as many rows as there is simulated output, that you just pasted into the sheet in step 2.
+4. The sheet "Summary" shows various tables summarising the output. The sheet "Graphs" shows various tables and graphs summarising the output, and the sheet "PDF_Graph" shows the graphs of the PDF of the total CDR, and ultimate claims.
 
 
