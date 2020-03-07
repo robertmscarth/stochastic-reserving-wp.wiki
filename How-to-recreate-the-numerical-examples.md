@@ -1,7 +1,7 @@
 On this page we describe how to recreate the numerical examples in the working party's papers.
 
 ### Example data
-The example data is in the folder [ExampleData](https://github.com/robertmscarth/stochastic-reserving-wp/tree/master/ExampleData). There are two example data sets called "Example 1" and "Example 2", which is indicated in the filename. The relevant files are:
+The example data is in the folder [ExampleData](https://github.com/robertmscarth/stochastic-reserving-wp/tree/master/ExampleData). There are two example data sets called "Example 1" and "Example 2", this is indicated in the filename. The relevant files are:
  * Example1.csv<br>
    This contains the claims triangle data for example 1
  * Example1_PriorUltimate.csv<br>
@@ -12,5 +12,25 @@ The example data is in the folder [ExampleData](https://github.com/robertmscarth
    This contains the paid claims triangle data for example 2
  * Example2_PriorUltimate.csv<br>
    This contains the prior ultimate estimates for example 2
+
+### Excel workbooks
+The excel workbooks that implement the bootstrap for the various models are in the folder [Bootstrapping/Excel](https://github.com/robertmscarth/stochastic-reserving-wp/tree/master/Bootstrapping/Excel). Also in this folder are files containing pre-simulated random numbers; these were used to create the numerical examples shown in the paper [A Practitioner's Introduction to Stochastic Reserving: The One-Year View](https://github.com/robertmscarth/stochastic-reserving-wp/blob/master/Paper/Paper2/A%20Practitioners%20Introduction%20-%20One%20Year%20View.pdf).
+
+The files implementing the bootstrap for the various models are:
+ * Bootstrapping AMW-BF (Const)
+ * Bootstrapping AMW-BF (Var)
+ * Bootstrapping Mack
+ * Bootstrapping ODP (Const)
+ * Bootstrapping ODP (Var)
+
+The following two files contain the pre-simulated random numbers for simulating the residuals:
+ * Mack Simulated Residuals
+ * ODP Simulated Residuals
+
+The following file contains the pre-simulated random numbers for simulating the prior ultimate claims:
+ * AMWBF Simulated Uniforms For Pseudo Ultimate
+
+### How to run the excel workbooks
+
 
 
