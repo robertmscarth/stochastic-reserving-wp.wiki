@@ -1,5 +1,5 @@
 ### Guide to the repo
-Click [here]() for a page describing the contents of the repo.
+Click [here](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/Guide-to-the-repo) for a page describing the contents of the repo.
 
 ### Bibliography
 Click [here](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/Bibliography) for a page containing links to all the papers in the bibliography.
