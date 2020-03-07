@@ -3,6 +3,12 @@
  * [Biblography for paper 2](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/Bibliography)
  * [How to re-create the numerical examples](https://github.com/robertmscarth/stochastic-reserving-wp/wiki/How-to-recreate-the-numerical-examples)
 
+### IFoA Working Parties
+The IFoA website host pages for the following working parties:
+ * [Pragmatic Stochastic Reserving](https://www.actuaries.org.uk/practice-areas/general-insurance/research-working-parties/pragmatic-stochastic-reserving)
+ * [Managing Uncertainty Qualitatively](https://www.actuaries.org.uk/practice-areas/general-insurance/research-working-parties/measuring-uncertainty-qualitatively-muq)
+ * [Managing Uncertainty with Professionalism](https://www.actuaries.org.uk/practice-areas/general-insurance/research-working-parties/managing-uncertainty-professionalism)
+
 ### Useful External Links
 Here are some links that might be useful
 
