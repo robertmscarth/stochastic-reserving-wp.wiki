@@ -31,6 +31,16 @@ The following file contains the pre-simulated random numbers for simulating the 
  * AMWBF Simulated Uniforms For Pseudo Ultimate
 
 ### How to run the excel workbooks
+We give a step-by-step guide to producing the Mack results for Example 1. The method is similar for the other models and methods, we describe any differences at the end.
 
+1. Open the file "Bootstrapping Mack.xlsb"
+2. Open the file "ExampleData/Example1.csv"
+3. Copy the data from "Example1.csv" to the sheet "Data" of "Bootstrapping Mack.xlsb". Do not overwrite the lookup formulas in column F
+4. Open the file "Mack Simulated Residuals.csv"
+5. Copy the data from "Mack Simulated Residuals.csv" to the sheet "Simulated Residuals" of "Bootstrapping Mack.xlsb". Copy from row 2, and paste into row 4.
+6. In "Bootstrapping Mack.xlsb" go to the sheet "Simulated Results". Make sure that the number of simulations in A2 is set to 10000. Press the button labelled "Simulate". The code will likely take a minute or two to run, depending on how powerful your computer is. Once it is run the rows 13 to 10012 will contain the simulated output. See the subsection below for how to create a summary of the output.
+
+ * For the ODP or AMW-BF models instead of using "Mack Simulated Residuals.csv" use "ODP Simulated Residuals.csv".
+ * For the AMW-BF models before step 6 above do the following: Open the file "AMWBF Simulated Uniforms For Pseudo Ultimate.csv". Copy the data from 
 
 
