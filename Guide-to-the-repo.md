@@ -1,6 +1,5 @@
 This page gives an overview of the contents of the repo.
 
-## Top Level Folders
 The top level folder are:
 * Boostrapping<br>
   This contains code an excel spreadsheets that implement various stochastic reserving models.
