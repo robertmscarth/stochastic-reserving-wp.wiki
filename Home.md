@@ -9,6 +9,9 @@ The IFoA website host pages for the following working parties:
  * [Managing Uncertainty Qualitatively](https://www.actuaries.org.uk/practice-areas/general-insurance/research-working-parties/measuring-uncertainty-qualitatively-muq)
  * [Managing Uncertainty with Professionalism](https://www.actuaries.org.uk/practice-areas/general-insurance/research-working-parties/managing-uncertainty-professionalism)
 
+### The Actuary
+The working party had an article in The Actuary magazine [here](https://www.theactuary.com/2020/06/04/stochastic-claims-reserving-models-taking-one-year-view)
+
 ### Useful External Links
 Here are some links that might be useful
 
